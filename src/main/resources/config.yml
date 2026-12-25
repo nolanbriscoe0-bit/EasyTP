@@ -1,0 +1,7 @@
+rtp:
+  min-radius: 500
+  max-radius: 5000
+  cooldown-seconds: 60
+request-timeout-seconds: 60
+max-bed-homes: 4
+warmup-seconds: 3
